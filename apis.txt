@@ -1,0 +1,146 @@
+## User Features
+
+for Register user
+
+for Login
+
+for Refresh access token
+
+for Update password
+
+for Get current user info
+
+for Logout
+
+for Update user details
+
+for Upload user files (e.g., profile image)
+
+for Download user data (in JSON format)
+
+for Delete account
+
+for Add/remove property to favorites
+
+for edit notification options
+
+
+
+
+## Sub-User Features
+
+for Create sub-user
+
+for login sub-user
+
+for Delete sub-user
+
+for Get sub-user info
+
+
+
+## Property Features
+for all properties (with optional filters)
+
+for property by ID
+
+for properties by user
+
+for Upload (create) property
+
+for Update property details
+
+
+
+
+
+## Inventory Features
+for Create inventory item
+
+for Update inventory item
+
+for Get inventory item by ID
+
+for Get all inventory items for a property
+
+
+
+
+## payments
+
+for create
+
+for get info
+
+for Update
+
+
+
+## chat  ( may be diffrent server )
+
+for create room
+
+for send msg into room
+
+for Receive msg from room
+
+
+## Referrals
+
+for get info all
+
+for get info one
+
+for update info
+
+for searching
+
+
+
+## credits
+
+for create
+
+for updates
+
+for spend credits
+
+
+
+## Dashboards
+
+maybe for all charts
+
+
+
+## invoices
+
+depends on its types
+
+
+## Books
+
+depends on options
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
